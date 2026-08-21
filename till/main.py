@@ -9,6 +9,8 @@ from pydantic import BaseModel, Field, model_validator
 
 from till.engine import export_close, reset_night, resume_close, snapshot, start_close
 from till.narration import (
+import utils.transport
+import utils.session
     NarrationProviderError,
     NarrationUnavailable,
     generate_narration,
